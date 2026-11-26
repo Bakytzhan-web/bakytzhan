@@ -1,9 +1,14 @@
+body{
+  width: 100%;
+  height: 100%;
+}
 .container{
   display: flex;
-  background-color: #bc1919;
+  background-color: #ffffff;
   height: 51px;
-  width: 100%;
+  width: 1280px;
   border-radius: 5px;
+  border: 1px solid #EDEEF1;
 }
 .header{
   display: flex;
@@ -16,20 +21,84 @@ img{
   width: 30px;
   height: 30px;
  display: flex;
-margin-top: 12px;
-margin-left: 10px;
-  
+  padding: 10px; 
 }
 input{
-  width: 100%;
   height: 28px;
-  border-radius: 5px;
-  margin-top: 10px;
+  border-radius: 5px ;
   width: 309px;
+  background-color: #EDEEF1;
+  border: 1px solid #EDEEF1;
 }
 .profile{
   height: 42px;
   width: 169px;
-  margin-top: 12px;
-margin-left: 10px;
+  margin-left: 262px;
+  margin-top: 4px;
+  padding: 0%;
 }
+.search{
+  display: flex;
+  gap: 10px;
+  margin: 10px;
+  flex-direction: center;
+}
+ul{
+  display: flex;
+  justify-content: space-between;
+}
+.logo{
+  width: 131px;
+  height:40px;
+  margin-left: 12px;
+}
+ .menu{
+ margin-left: 22px;
+  display: flex;
+  gap: 40px;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  color: #ffffff;
+ 
+ }
+.search-input{
+  height: 58px;
+  margin-left: 76px;
+  width: 512px;
+  background-color: #353534;
+  border: 2px solid #5D3F3B;
+}
+.search-input::placeholder{
+  color: #ffffff;
+}
+
+.container2{
+  display: flex;
+  background-color: #ffffff;
+  height: 64px;
+  width: 1280px;
+  border-radius: 5px;
+  border: 1px solid #EDEEF1;
+  background-color: #131313;
+}
+.search-icon{
+  height: 36px;
+  width: 186px;
+  margin-left: 76px;
+}
+.menu3{
+  margin-left: 22px;
+  display: flex;
+  gap: 40px;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  color: #ffffff;
+  height: 36px;
+}
+
